@@ -10,7 +10,7 @@
 도구 > 지갑구성파일 클릭
 
 
-![](http://storage.googleapis.com/cr-resource/image/0dc628560f79d20a3528da37b530d2f3/kcoin/600/25dfd8be8157ce3213bcce78bad83d2a.jpg)
+!http://storage.googleapis.com/cr-resource/image/0dc628560f79d20a3528da37b530d2f3/kcoin/600/25dfd8be8157ce3213bcce78bad83d2a.jpg!
 
 
 2. When Notepad is opened,  Copy(ctrl+C) and Paste( ctrl+V ) the text in below 
