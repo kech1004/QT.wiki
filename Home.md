@@ -1,5 +1,9 @@
 <KOD Wallet user guide>
 
+
+
+
+  run  Kodcoin -qt.exe
 1. Tools > Open Wallet Configuration File
 
 ![](http://storage.googleapis.com/cr-resource/image/0dc628560f79d20a3528da37b530d2f3/kcoin/600/25dfd8be8157ce3213bcce78bad83d2a.jpg)
