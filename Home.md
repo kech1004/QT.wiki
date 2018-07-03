@@ -2,10 +2,7 @@
 
 1. Tools > Open Wallet Configuration File
 
-
-
-![](https://mail.google.com/mail/u/0/?ui=2&ik=578f86d3f5&view=fimg&th=1645d2f8b81cd709&attid=0.1&disp=emb&realattid=ii_jj4uvuox0_1645d2f225206169&attbid=ANGjdJ977lf4yslw0Nb6elf8mUvqZTJQbkOXC1aY0JuzfhNhDRlJKA9wdIc3128Sjus9ezc_Ey9Q6wDjobU7fiQPWtEq3VsxJNh5ZNhrQMl3bb7xxOc-KmZvt8f8Eis&sz=w990-h786&ats=1530617515427&rm=1645d2f8b81cd709&zw&atsh=1)
-
+![](http://storage.googleapis.com/cr-resource/image/0dc628560f79d20a3528da37b530d2f3/kcoin/600/25dfd8be8157ce3213bcce78bad83d2a.jpg)
 
 
 2. When Notepad is opened,  Copy(ctrl+C) and Paste( ctrl+V ) the text in below 
